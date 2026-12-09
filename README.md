@@ -534,7 +534,7 @@ Writing and teaching what you know is one of the best ways to grow as an enginee
   <tr>
     <td align="center"><img src="https://www.google.com/s2/favicons?domain=taskade.com&sz=128" width="32" height="32" alt="Taskade logo"><br><a href="https://www.taskade.com/pricing"><ins><b>Taskade</b></ins></a></td>
     <td>Turn one prompt into a hosted app for courses, client portals, and demos</td>
-    <td align="center"><b>30% off first year on yearly plans</b><br><sub>⌛ Ends Dec 31, 2026</sub></td>
+    <td align="center"><b>30% off first year on yearly plans for new subscribers</b><br><sub>⌛ Ends Dec 31, 2026</sub></td>
     <td align="center" nowrap><a href="https://www.taskade.com/pricing"><img src="https://img.shields.io/badge/Code-CYBER-f97316?style=for-the-badge&labelColor=111827" alt="CYBER" height="26"></a></td>
     <td align="center">🟢&nbsp;Live</td>
   </tr>
@@ -620,7 +620,7 @@ Black Friday 2026 is on **Nov 27, 2026** and Cyber Monday 2026 is on **Nov 30, 2
 - **Beehiiv**: Up to 20% off with code `DCUBE20OFF`
 - **Ghost**: Up to 20% off annual plans
 - **Teachable**: Up to 30% off
-- **Taskade**: 30% off first year on yearly plans with code `CYBER`
+- **Taskade**: 30% off first year on yearly plans for new subscribers with code `CYBER`
 - **Kit (formerly ConvertKit)**: Up to 25% off annual Pro plan
 - …and 1 more in [Creator Tools](#creator-tools).
 
